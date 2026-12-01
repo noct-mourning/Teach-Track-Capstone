@@ -23,18 +23,22 @@ My Subjects
 </section>
 
 
-<section class="panel">
-
-  <div class="empty-state">
-
-    <h3>No subjects yet</h3>
-
-    <p>
-      Your subjects will appear here once you add them.
-    </p>
-
-  </div>
-
+<section class="subject-grid" style="margin-top:0">
+  {% for o in offerings %}
+    <article class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">{{ o.subject.code }}</span>
+        <span class="section-tag">{{ o.section }}</span>
+      </div>
+      <h3>{{ o.subject.title }}</h3>
+      <p class="subject-desc">{{ o.semester }}<span>·</span>{{ o.teacher.get_full_name|default:o.teacher.username }}</p>
+    </article>
+  {% empty %}
+    <div class="panel empty-state">
+      <h3>No classes assigned</h3>
+      <p>The admin will assign your classes. They'll appear here.</p>
+    </div>
+  {% endfor %}
 </section>
 
 {% endblock %}

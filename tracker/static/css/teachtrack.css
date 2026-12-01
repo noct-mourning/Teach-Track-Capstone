@@ -94,3 +94,7 @@ a.action-tile small{text-decoration:none}
 .feature .action-symbol{margin-bottom:6px}
 .land-footer{max-width:1200px;margin:0 auto;padding:25px 42px}
 @media(max-width:860px){.land-hero{grid-template-columns:1fr;padding:40px 22px}.land-hero h1{font-size:32px}.feature-grid,.feature-grid.three{grid-template-columns:1fr 1fr}.land-nav{padding:12px 20px}.land-links{display:none}.land-section{padding:20px 22px 40px}}
+
+/* ---- class cards ---- */
+.subject-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.subject-grid .empty-state{grid-column:1/-1}

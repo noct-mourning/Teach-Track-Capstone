@@ -14,7 +14,7 @@
 <div class="app-shell">
 
   <aside class="sidebar" id="sidebar">
-    <a class="brand" href="/">
+    <a class="brand" href="{% url 'dashboard' %}">
       <span class="brand-mark">T</span>
       <span class="brand-copy">
         <strong>teachtrack</strong>
@@ -49,7 +49,7 @@
         </div>
         <form method="post" action="{% url 'logout' %}" class="logout-form">
           {% csrf_token %}
-          <button type="submit" class="logout-btn" title="Log out">⏻</button>
+          <button type="submit" class="logout-btn">Log out</button>
         </form>
       </div>
     </div>
